@@ -1,4 +1,4 @@
-**Bem vindo à apresentação do Lokomat and ZeroG!**
+**Bem vindo à apresentação do LokoMat e ZeroG!**
 
 **DESCRIÇÃO**
 
